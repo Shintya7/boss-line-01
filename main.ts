@@ -18,7 +18,7 @@ function main(): void {
   // The brief's beats, guarded so a careless edit cannot drop one:
   // the "family" claim, the exact approved-PTO moment, the launch-week
   // override, and the final-clause turn.
-  for (const beat of ["'family,'", "Bali PTO in March", "launch week", "putting myself up for adoption"]) {
+  for (const beat of ["'family,'", "Bali PTO in March", "launch week", "Dad,", "putting myself up for adoption"]) {
     if (!LINE.includes(beat)) {
       throw new Error(`line is missing its beat: ${beat}`);
     }
